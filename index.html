@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peminjaman Ruang Kampus</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background: #f4f6f9; margin: 0; }
+        header { background: #1e293b; color: white; padding: 16px 32px; display: flex; justify-content: space-between; align-items: center; }
+        nav a { color: #e2e8f0; text-decoration: none; margin-left: 20px; font-weight: 500; }
+        .container { max-width: 900px; margin: 32px auto; background: white; padding: 28px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+        th, td { border: 1px solid #cbd5e1; padding: 12px; text-align: left; }
+        th { background: #f1f5f9; }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Peminjaman Ruang Kampus</h2>
+        <nav>
+            <a href="index.html">Daftar Ruang</a>
+            <a href="booking.html">Form Peminjaman</a>
+            <a href="notification.html">Notifikasi</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+    <div class="container">
+        <h3>Daftar Ruangan Kampus</h3>
+        <table>
+            <thead>
+                <tr><th>Kode</th><th>Nama Ruangan</th><th>Kapasitas</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>R.4.4-6</td><td>Lab Rekayasa Perangkat Lunak</td><td>40 Orang</td><td>Tersedia</td></tr>
+                <tr><td>R.3.2-1</td><td>Ruang Seminar Utama</td><td>100 Orang</td><td>Terjadwal (09:00 - 11:00)</td></tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
